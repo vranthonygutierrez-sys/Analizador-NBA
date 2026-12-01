@@ -1,0 +1,11 @@
+fecha_utc,inicio_partido,partido,casa,cuota_visita,prob_visita,cuota_local,prob_local,linea_spread_visita,cuota_spread_visita,cuota_spread_local,total_puntos,prom_pf_visita,prom_pc_visita,prom_pf_local,prom_pc_local,proy_puntos_visita,proy_puntos_local
+2026-12-01T02:17:06.456001+00:00,2026-12-01T00:10:00Z,Denver Nuggets @ Detroit Pistons,DraftKings,26.0,3.8,1.01,99.0,10.5,1.98,1.77,215.5,1.4,1.8,1.8,2.8,2.1,1.8
+2026-12-01T02:17:06.456001+00:00,2026-12-01T00:10:17Z,Washington Wizards @ Charlotte Hornets,,,,,,13.5,1.95,1.8,215.5,112.0,124.2,100.8,107.0,109.5,112.5
+2026-12-01T02:17:06.456001+00:00,2026-12-01T00:40:41Z,Los Angeles Lakers @ Houston Rockets,DraftKings,3.55,28.2,1.29,77.5,6.5,1.87,1.87,213.5,0.0,0.0,0.0,0.0,,
+2026-12-01T02:17:06.456001+00:00,2026-12-01T00:41:58Z,Oklahoma City Thunder @ Brooklyn Nets,DraftKings,1.17,85.5,5.0,20.0,-7.5,1.91,1.8,222.5,0.0,0.0,0.0,0.0,,
+2026-12-01T02:17:06.456001+00:00,2026-12-01T01:10:14Z,San Antonio Spurs @ Milwaukee Bucks,DraftKings,2.65,37.7,1.47,68.0,4.5,1.91,1.83,243.5,0.0,0.0,0.0,0.0,,
+2026-12-01T02:17:06.456001+00:00,2026-12-01T01:11:00Z,Boston Celtics @ Dallas Mavericks,FanDuel,1.2,83.3,4.4,22.7,-8.5,1.85,1.89,215.5,0.0,0.0,0.0,0.0,,
+2026-12-01T02:17:06.456001+00:00,2026-12-01T03:10:00Z,New Orleans Pelicans @ Sacramento Kings,DraftKings,1.8,55.6,2.05,48.8,-1.5,1.88,1.94,232.5,0.0,0.0,0.0,0.0,,
+2026-12-01T02:17:06.456001+00:00,2026-12-02T00:10:00Z,Indiana Pacers @ Cleveland Cavaliers,FanDuel,2.32,43.1,1.64,61.0,3.5,1.91,1.91,237.5,0.0,0.0,0.0,0.0,,
+2026-12-01T02:17:06.456001+00:00,2026-12-02T00:10:00Z,Memphis Grizzlies @ Philadelphia 76ers,FanDuel,2.72,36.8,1.49,67.1,5.5,1.88,1.94,228.5,0.0,0.0,0.0,0.0,,
+2026-12-01T02:17:06.456001+00:00,2026-12-02T00:40:00Z,Atlanta Hawks @ Miami Heat,FanDuel,2.22,45.0,1.69,59.2,2.5,1.93,1.89,236.5,0.0,0.0,0.0,0.0,,
